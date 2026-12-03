@@ -18,7 +18,10 @@
 
 
 #### 1.2 SIP国标对讲平台（Sip协议对讲）
-SIP国标对讲，采用RFC 3261国际标准，以及国内标准系列，如公安部发布的ePDT融合协议(pSIP)等，应广大企业和开发者的强烈需求，该平台即将发布
+SIP国标对讲，采用RFC 3261国际标准，以及国内标准系列，如公安部发布的ePDT融合协议(pSIP)等，应广大企业和开发者的强烈需求，请参考gitee介绍，公专融合对讲通讯已基本实现
+
+![](https://gitee.com/zhousiraaa/mypoc/raw/master/image/epoc/epoc-spec.png)
+![](https://gitee.com/zhousiraaa/mypoc/raw/master/image/epoc/epoc-device-login.jpg)![](https://gitee.com/zhousiraaa/mypoc/raw/master/image/epoc/epoc-device-main.jpg)![](https://gitee.com/zhousiraaa/mypoc/raw/master/image/epoc/epoc-device-siplog.jpg)
 
 ##### 1.2.1 SIP 协议介绍
 全称: Session Initiation Protocol，它是当前全球互联网和通信行业中的核心规范，由互联网工程任务组（IETF）在 2002 年 6 月发布 RFC 3261技术规范，与RFC 3261相关补允标准有（仅列举常用的）
